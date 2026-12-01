@@ -27,7 +27,7 @@ A Kubernetes environment consists of a group of machines called a **Cluster**. A
 
 The following diagram illustrates the overall architecture of a Kubernetes cluster and the relationship between its major components.
 
-![Kubernetes Architecture](images/kubernetes-architecture.png)
+![Kubernetes Architecture](images/Kubernetes Cluster Architecture.png)
 
 ## 1. Control Plane
 
