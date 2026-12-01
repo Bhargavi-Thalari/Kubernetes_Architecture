@@ -29,6 +29,7 @@ The following diagram illustrates the overall architecture of a Kubernetes clust
 
 ![Kubernetes Architecture](images/Kubernetes Cluster Architecture.png)
 
+
 ## 1. Control Plane
 
 The Control Plane is responsible for managing the Kubernetes cluster. It makes decisions, monitors the cluster, and ensures that applications run according to the desired state.
